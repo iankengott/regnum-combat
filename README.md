@@ -23,4 +23,3 @@ does not mutate another mod's VM state directly.
 
 Repository scaffold only. Target platform: NeoForge 1.21.1. First prototype is
 one combo and one permission-checked reverse-unwriting interaction.
-Precision melee and spell-disruption systems for the Regnum SMP
